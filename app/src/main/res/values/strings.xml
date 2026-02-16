@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Cerita Nabi dan Rasul</string>
+    <string name="prophet_list_title">Cerita Nabi &amp; Rasul</string>
+    <string name="back_button">Kembali</string>
+    <string name="about_title">Tentang</string>
+    <string name="story_title">Cerita</string>
+</resources>
